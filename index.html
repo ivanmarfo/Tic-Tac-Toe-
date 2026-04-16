@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tic Tac Toe By Ivan Marfo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🔥 Tic Tac Toe </h1>
+
+  <div class="top-bar">
+    <button id="modeBtn">Switch to AI 🤖</button>
+    <button id="themeBtn">🌙</button>
+  </div>
+
+  <div id="status">Player X's Turn</div>
+
+  <div class="scoreboard">
+    <span>X: <span id="scoreX">0</span></span>
+    <span>O: <span id="scoreO">0</span></span>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <button id="restart">Restart 🔄</button>
+</div>
+
+<audio id="clickSound" src="https://www.fesliyanstudios.com/play-mp3/387"></audio>
+<audio id="winSound" src="https://www.fesliyanstudios.com/play-mp3/438"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
